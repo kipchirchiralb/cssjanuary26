@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro To CSS</title>
+    <link rel="stylesheet" href="intro.css">
+</head>
+<body>
+    <h1>CSS - Cascading Style sheet</h1>
+    <p>CSS is used to style HTML elements. It allows you to change colors, fonts, layouts, and more to enhance the appearance of your web pages.</p>
+    <h2>CSS Syntax</h2>
+    <pre>   
+        selector {
+            property: value;
+            property: value;
+        }
+    </pre>
+    <p>A selector identifies and element or group of elements to style </p>
+    <p>A property is the aspect you want to enhance e.g. color, fontsize,background </p>
+    <p>A value is the specific setting you want to apply to the property e.g. red, 16px, blue </p>
+    <h2 style="color: red;font-style: italic;">Where to put you CSS</h2>
+    <ul>
+        <li>Inline CSS - using the style attribute inside HTML elements</li>
+        <li>Internal CSS - using a &lt;style&gt; element in the &lt;head&gt; section</li>
+        <li>External CSS - linking to an external .css file using the &lt;link&gt; element</li>
+    </ul>
+    <style>
+        body{
+            background-color: lightblue;
+        }
+        h1{
+            color: navy;
+            text-align: center;
+        }
+        li{
+            font-size: 18px;
+        }
+    </style>
+</body>
+</html>
